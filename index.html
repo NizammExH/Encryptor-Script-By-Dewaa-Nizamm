@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Encryptor Script - Dewaa Nizamm</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="enc.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="square s1"></div>
+    <div class="square s2"></div>
+    <div class="square s3"></div>
+    <div class="square s4"></div>
+  </div>
+
+  <div class="wrap" role="main" aria-label="Encryptor Script">
+    <div class="header">
+      <div class="logo">ES</div>
+      <div>
+        <h1>Encryptor Script</h1>
+        <div class="lead">Telegram: @DewaaNizammAI</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="left">
+        <label id="dropzone" class="upload">
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none" style="margin-bottom:6px"><path d="M12 3v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M5 13l7-7 7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <p id="prompt-text">Press or place file here</p>
+          <div class="sub">Support mobile — tap to select file</div>
+          <input id="fileInput" type="file" accept=".js" style="display:none" />
+          <div id="fileMeta" class="file-meta"></div>
+        </label>
+
+        <div style="display:flex;gap:12px;align-items:center;margin-top:12px">
+          <button id="encryptBtn" class="btn" disabled>Encrypt & Download</button>
+          <div id="statusBadge" style="font-size:13px;color:var(--muted)"> </div>
+        </div>
+
+        <div class="progress-wrap" style="margin-top:12px">
+          <div class="progress"><i id="progressBar"></i></div>
+        </div>
+
+        <footer>
+          <div style="margin-top:10px;color:var(--muted)">Note: After encryption, don't forget to try it</div>
+        </footer>
+      </div>
+
+      <div class="right">
+        <div class="card-info">
+          <div class="info-line"><span>File Name</span><span id="infoName">—</span></div>
+          <div class="info-line"><span>Size</span><span id="infoSize">—</span></div>
+          <div class="info-line"><span>Format</span><span>.js</span></div>
+
+          <div class="notice">
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="jepangenc.js"></script>
+</body>
+</html>
